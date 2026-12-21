@@ -95,4 +95,20 @@ go vet ./...
 ## Author
 
 **Sukanya T**  
-B.Tech – Artificial Intelligence and Data Science
+B.Tech – Artificial Intelligence and Data 
+## API Documentation Screenshots
+
+### Swagger UI Overview
+![Swagger UI Overview](screenshots/swagger-overview.png)
+
+### Create Employee Request
+![Create Employee Request](screenshots/swagger-create-employee.png)
+
+### POST - Create Employee
+![POST - Create Employee](screenshots/swagger-post.png)
+
+### PUT - Update Employee
+![PUT - Update Employee](screenshots/swagger-put.png)
+
+### DELETE - Delete Employee
+![DELETE - Delete Employee](screenshots/swagger-delete.png)
